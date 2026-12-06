@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kobo Assets
 
-<!--
-**koboassets/koboassets** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Low-poly Japanese 3D assets for games** — towns, shrines, schools, yokai, vehicles, snow country, islands and more.
 
-Here are some ideas to get you started:
+- 100+ packs, 4,000+ models
+- Ready for **Godot**, **Unity** and **Blender** (GLB / FBX / .blend)
+- Game-ready: collision, moving parts, sample scenes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find the packs
+
+- 🛒 Fab: https://www.fab.com/sellers/Kobo%20Assets
+- 🎮 itch.io: https://kobo-assets.itch.io/
+- 🐦 X: https://x.com/koboassets
